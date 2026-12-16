@@ -34,6 +34,14 @@ description: 贺杰的个人学术主页，关注大语言模型自动化漏洞�
 <section id="research" class="profile-section" aria-labelledby="research-title">
   <h2 id="research-title">科研与项目经历</h2>
   <article class="project">
+    <h3>TraceGuard 图像取证平台 V1.0</h3>
+    <p class="project-meta">2026.08 完成开发 · 软件著作权登记材料准备中</p>
+    <ul>
+      <li>面向网络图片审核与生成图像筛查，支持图像真伪检测、可疑区域定位和风险评估。</li>
+      <li>通过热力图、区域标注和篡改掩膜展示检测依据，支持批量检测和分析报告导出。</li>
+    </ul>
+  </article>
+  <article class="project">
     <h3>基于大语言模型的自动化漏洞利用研究</h3>
     <p class="project-meta">第48期 PRP 项目 · 成员</p>
     <ul><li>探索 LLM 在自动化渗透测试与漏洞挖掘中的应用。</li><li>研究如何通过 Prompt Engineering 与模型微调提升自动化利用的成功率。</li></ul>
