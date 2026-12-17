@@ -53,6 +53,14 @@ description: 贺杰的个人学术主页，关注大语言模型自动化漏洞�
   </article>
 </section>
 
+<section id="papers" class="profile-section" aria-labelledby="papers-title">
+  <h2 id="papers-title">论文</h2>
+  <article class="project">
+    <h3>大模型赋能的AIGC伪造图像鉴别与定位技术综述</h3>
+    <p class="project-meta">《计算机学报》（CJC）在投 · 共同第一作者</p>
+  </article>
+</section>
+
 <section id="honors" class="profile-section" aria-labelledby="honors-title">
   <h2 id="honors-title">荣誉奖项</h2>
   <ul class="dated-list">
