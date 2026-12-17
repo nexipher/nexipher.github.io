@@ -11,7 +11,7 @@
 
 .wrapper-masthead {
   position: sticky;
-  top: 40px;
+  top: 72px;
 }
 
 .site-avatar {
@@ -65,6 +65,7 @@
     align-items: center;
     min-height: 44px;
     font-size: .9rem;
+    font-weight: 600;
     color: var(--color-text-secondary);
     text-decoration: none;
     border-bottom: 2px solid transparent;
@@ -73,7 +74,6 @@
     &[aria-current="page"] {
       color: var(--color-primary);
       border-bottom-color: currentColor;
-      font-weight: 600;
     }
   }
 }
