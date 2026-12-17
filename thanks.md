@@ -5,4 +5,5 @@ permalink: /thanks/
 ---
 
 ## 🙏 致谢
-- 感谢 barryclark 开发的 jekyll-now 项目，简化了 Jekyll + GitHub Pages 的部署流程，让个人主页搭建变得零门槛。
+
+*本站基于 Jekyll + GitHub Pages 构建，感谢 [jekyll-now](https://github.com/barryclark/jekyll-now) 项目提供的基础模板。*

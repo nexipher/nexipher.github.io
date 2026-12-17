@@ -23,7 +23,3 @@ permalink: /about/
 ### 业余生活
 
 不写代码的时候，我喜欢阅读科幻小说、关注科技前沿动态。偶尔也会参与志愿服务活动，在与不同人群的交流中拓宽视野。
-
----
-
-*本站基于 Jekyll + GitHub Pages 构建，感谢 [jekyll-now](https://github.com/barryclark/jekyll-now) 项目提供的基础模板。*
