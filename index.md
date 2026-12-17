@@ -56,6 +56,7 @@ description: 贺杰的个人学术主页，关注大语言模型自动化漏洞�
 <section id="honors" class="profile-section" aria-labelledby="honors-title">
   <h2 id="honors-title">荣誉奖项</h2>
   <ul class="dated-list">
+    <li><strong>上海交通大学本科生C等优秀奖学金</strong><span class="date">2025–2026学年</span></li>
     <li><div><strong>2026第二届大学生人工智能安全竞赛 · 作品赛</strong><span class="award-result">一等奖</span></div><time datetime="2026-08">2026.08</time></li>
     <li><strong>唐仲英德育奖学金</strong><time datetime="2025-02">2025.02</time></li>
     <li><strong>上海交通大学“三好学生”</strong><time datetime="2022-10">2022.10</time></li>
